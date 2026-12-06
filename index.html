@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Kitchen Measure-Up</title>
+<meta name="description" content="Measure up kitchens on site by voice: floor plan, wall drawings, 3D and a list for Mozaik.">
+<meta name="theme-color" content="#2563eb">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Measure-Up">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<link rel="manifest" href="manifest.json">
+<link rel="icon" type="image/png" sizes="192x192" href="icons/icon-192.png">
+<link rel="apple-touch-icon" sizes="180x180" href="icons/apple-touch-icon.png">
+<style>
+  :root { color-scheme: light dark; }
+  html, body { margin: 0; background: #ffffff; color: #151515; -webkit-text-size-adjust: 100%; }
+  @media (prefers-color-scheme: dark) { html, body { background: #141414; color: #f2f2f2; } }
+  body { padding: env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left); }
+  * { -webkit-tap-highlight-color: rgba(37,99,235,.15); }
+  button:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-visible { outline: 2px solid #2563eb; outline-offset: 2px; }
+  @keyframes kmuPulse { 0%,100% { opacity: 1; transform: scale(1); } 50% { opacity: .35; transform: scale(.8); } }
+  .kmu-pulse { animation: kmuPulse 1s ease-in-out infinite; }
+  #boot { font: 16px -apple-system, system-ui, sans-serif; padding: 24px; opacity: .6; }
+</style>
+</head>
+<body>
+<div id="root"><div id="boot">Loading Kitchen Measure-Up…</div></div>
+<script src="app.js"></script>
+</body>
+</html>
