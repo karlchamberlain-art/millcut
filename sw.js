@@ -1,4 +1,4 @@
-const CACHE = "kmu-v1a970eb";
+const CACHE = "millcut-v7a05804";
 const SHELL = ["./", "index.html", "app.js", "manifest.json", "icons/icon-192.png", "icons/icon-512.png", "icons/apple-touch-icon.png"];
 self.addEventListener("install", (e) => {
   // Take over at once. Do not wait for every tab to close.
@@ -6,7 +6,7 @@ self.addEventListener("install", (e) => {
   e.waitUntil(caches.open(CACHE).then((c) => Promise.all(SHELL.map((u) => fetch(u, { cache: "reload" }).then((r) => (r.ok ? c.put(u, r) : null)).catch(() => null)))));
 });
 self.addEventListener("activate", (e) => {
-  e.waitUntil(caches.keys().then((keys) => Promise.all(keys.filter((k) => k !== CACHE).map((k) => caches.delete(k)))).then(() => self.clients.claim()));
+  e.waitUntil(caches.keys().then((keys) => Promise.all(keys.filter((k) => k !== CACHE && k.indexOf("millcut-") === 0).map((k) => caches.delete(k)))).then(() => self.clients.claim()));
 });
 // Network first, skipping the browser's own HTTP cache (GitHub Pages lets it hold files for 10 minutes),
 // so a phone with signal always gets the newest app. Offline it falls back to the saved copy.

@@ -1,6 +1,6 @@
 {
-  "name": "Kitchen Measure-Up",
-  "short_name": "Measure-Up",
+  "name": "Millcut",
+  "short_name": "Millcut",
   "description": "Measure up kitchens on site by voice: floor plan, wall drawings, 3D and a list for Mozaik.",
   "start_url": "./",
   "scope": "./",
