@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Millcut</title>
-<meta name="app-version" content="v11216ab">
+<meta name="app-version" content="v07b2b29">
 <meta name="description" content="Measure up kitchens on site by voice: floor plan, wall drawings, 3D and a list for Mozaik.">
 <meta name="theme-color" content="#2563eb">
 <meta name="apple-mobile-web-app-capable" content="yes">
@@ -30,10 +30,15 @@
   @media (prefers-color-scheme: dark) { #bottom-bar { background: rgba(20,20,20,.96); border-top-color: rgba(242,242,242,.16); } }
   #bottom-bar button { flex: 1 1 0; min-width: 0; height: 52px; border: none; border-radius: 10px; font: 600 13px/15px -apple-system, system-ui, sans-serif; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 3px; cursor: pointer; }
   body { padding-bottom: calc(84px + env(safe-area-inset-bottom)); }
+  body.plan-full { overflow: hidden; }
+  body.plan-full #bottom-bar { display: none; }
+  #plan-full svg.plan-view { max-width: none !important; max-height: 100% !important; width: 100%; height: 100%; }
+  #zoom-inner > div { width: 100%; height: 100%; display: flex; align-items: center; }
+  #plan-full:fullscreen { width: 100vw; height: 100vh; }
 </style>
 </head>
 <body>
 <div id="root"><div id="boot">Loading Millcut…</div></div>
-<script src="app.js?v=v11216ab"></script>
+<script src="app.js?v=v07b2b29"></script>
 </body>
 </html>

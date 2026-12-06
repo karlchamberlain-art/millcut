@@ -1,4 +1,4 @@
-const CACHE = "millcut-v11216ab";
+const CACHE = "millcut-v07b2b29";
 const SHELL = ["./", "index.html", "app.js", "manifest.json", "icons/icon-192.png", "icons/icon-512.png", "icons/apple-touch-icon.png"];
 self.addEventListener("install", (e) => {
   // Take over at once. Do not wait for every tab to close.
