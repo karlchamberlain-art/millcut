@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Millcut</title>
-<meta name="app-version" content="vf8660a8">
+<meta name="app-version" content="veabc40d">
 <meta name="description" content="Measure up kitchens on site by voice: floor plan, wall drawings, 3D and a shareable job code.">
 <meta name="theme-color" content="#A35D30">
 <meta name="apple-mobile-web-app-capable" content="yes">
@@ -27,20 +27,19 @@
   #boot { font: 16px -apple-system, system-ui, sans-serif; padding: 24px; opacity: .6; }
   /* On a phone the plan stays pinned at the top; things you jump to stop below it. */
   @media (max-width: 879px) { [id^=unit-row-], [id^=card-], [id^=row-], [id^=units-wall-], input, select, textarea { scroll-margin-top: 40vh; } }
-  /* Release O: big tabs pinned at the top; one part of the job at a time. */
-  :root { --tabs-h: 65px; }
-  #tab-bar { position: sticky; top: 0; z-index: 12; display: flex; gap: 4px; padding: 6px 0; margin: 4px 0 2px; background: #FBF7EE; border-bottom: 1px solid rgba(66,65,65,.15); }
-  @media (prefers-color-scheme: dark) { #tab-bar { background: #1F1D1C; border-bottom-color: rgba(244,239,230,.15); } }
-  #tab-bar button { flex: 1 1 0; min-width: 0; height: 52px; border: none; border-radius: 12px; padding: 0 2px; font: 600 12px/14px -apple-system, system-ui, sans-serif; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 3px; cursor: pointer; }
-  #sticky-area svg.plan-view { max-height: min(38vh, 440px) !important; }
+  /* Release S: one bottom tab bar, 8 / 16 / 24 spacing, three type sizes (22 / 17 / 13). */
+  :root { --tabs-h: 64px; }
+  #tab-bar { position: fixed; left: 0; right: 0; bottom: 0; z-index: 20; display: flex; gap: 0; padding: 4px 4px calc(4px + env(safe-area-inset-bottom)); margin: 0; background: #FBF7EE; border-top: 1px solid rgba(66,65,65,.12); }
+  @media (prefers-color-scheme: dark) { #tab-bar { background: #1F1D1C; border-top-color: rgba(244,239,230,.15); } }
+  #tab-bar button { flex: 1 1 0; min-width: 0; height: 56px; border: none; border-radius: 10px; padding: 0; font: 600 11px/13px -apple-system, system-ui, sans-serif; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 3px; cursor: pointer; background: transparent; }
+  #sticky-area svg.plan-view { max-height: min(58vh, 520px) !important; }
   body[data-tab=walls] #sticky-area svg.plan-view { max-height: min(24vh, 300px) !important; }
   [hidden] { display: none !important; }
-  #bottom-bar { position: fixed; left: 0; right: 0; bottom: 0; z-index: 20; display: flex; gap: 6px; padding: 8px 10px calc(10px + env(safe-area-inset-bottom)); background: rgba(251,247,238,.97); border-top: 1px solid rgba(66,65,65,.2); }
-  @media (prefers-color-scheme: dark) { #bottom-bar { background: rgba(31,29,28,.97); border-top-color: rgba(244,239,230,.18); } }
-  #bottom-bar button { flex: 1 1 0; min-width: 0; height: 52px; border: none; border-radius: 10px; font: 600 13px/15px -apple-system, system-ui, sans-serif; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 3px; cursor: pointer; }
-  body { padding-bottom: calc(84px + env(safe-area-inset-bottom)); }
+  #helper-btn { width: 44px; height: 44px; border: none; border-radius: 22px; padding: 0; display: inline-flex; align-items: center; justify-content: center; cursor: pointer; flex: 0 0 auto; }
+  #helper-btn span { display: none; }
+  body { padding-bottom: calc(var(--tabs-h) + 24px + env(safe-area-inset-bottom)); }
   body.plan-full { overflow: hidden; }
-  body.plan-full #bottom-bar { display: none; }
+  body.plan-full #tab-bar { display: none; }
   #plan-full svg.plan-view { max-width: none !important; max-height: 100% !important; width: 100%; height: 100%; }
   #zoom-inner > div { width: 100%; height: 100%; display: flex; align-items: center; }
   #plan-full:fullscreen { width: 100vw; height: 100vh; }
@@ -48,6 +47,6 @@
 </head>
 <body>
 <div id="root"><div id="boot">Loading Millcut…</div></div>
-<script src="app.js?v=vf8660a8"></script>
+<script src="app.js?v=veabc40d"></script>
 </body>
 </html>
