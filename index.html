@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Millcut</title>
-<meta name="app-version" content="vb68a6b9">
+<meta name="app-version" content="v6e839ec">
 <meta name="description" content="Measure up kitchens on site by voice: floor plan, wall drawings, 3D and a shareable job code.">
-<meta name="theme-color" content="#2563eb">
+<meta name="theme-color" content="#A35D30">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="Millcut">
@@ -16,18 +16,19 @@
 <link rel="apple-touch-icon" sizes="180x180" href="icons/apple-touch-icon.png">
 <style>
   :root { color-scheme: light dark; }
-  html, body { margin: 0; background: #ffffff; color: #151515; -webkit-text-size-adjust: 100%; }
-  @media (prefers-color-scheme: dark) { html, body { background: #141414; color: #f2f2f2; } }
+  html, body { margin: 0; background: #FBF7EE; color: #424141; -webkit-text-size-adjust: 100%; }
+  @media (prefers-color-scheme: dark) { html, body { background: #1F1D1C; color: #F4EFE6; } }
   body { padding: env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left); }
-  * { -webkit-tap-highlight-color: rgba(37,99,235,.15); }
-  button:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-visible { outline: 2px solid #2563eb; outline-offset: 2px; }
+  * { -webkit-tap-highlight-color: rgba(163,93,48,.18); }
+  button:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-visible { outline: 2px solid #A35D30; outline-offset: 2px; }
+  @media (prefers-color-scheme: dark) { button:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-visible { outline-color: #E3A878; } }
   @keyframes kmuPulse { 0%,100% { opacity: 1; transform: scale(1); } 50% { opacity: .35; transform: scale(.8); } }
   .kmu-pulse { animation: kmuPulse 1s ease-in-out infinite; }
   #boot { font: 16px -apple-system, system-ui, sans-serif; padding: 24px; opacity: .6; }
   /* On a phone the plan stays pinned at the top; things you jump to stop below it. */
   @media (max-width: 879px) { [id^=unit-row-], [id^=card-], [id^=row-], [id^=units-wall-], input, select, textarea { scroll-margin-top: 47vh; } }
-  #bottom-bar { position: fixed; left: 0; right: 0; bottom: 0; z-index: 20; display: flex; gap: 6px; padding: 8px 10px calc(10px + env(safe-area-inset-bottom)); background: rgba(255,255,255,.96); border-top: 1px solid rgba(21,21,21,.16); }
-  @media (prefers-color-scheme: dark) { #bottom-bar { background: rgba(20,20,20,.96); border-top-color: rgba(242,242,242,.16); } }
+  #bottom-bar { position: fixed; left: 0; right: 0; bottom: 0; z-index: 20; display: flex; gap: 6px; padding: 8px 10px calc(10px + env(safe-area-inset-bottom)); background: rgba(251,247,238,.97); border-top: 1px solid rgba(66,65,65,.2); }
+  @media (prefers-color-scheme: dark) { #bottom-bar { background: rgba(31,29,28,.97); border-top-color: rgba(244,239,230,.18); } }
   #bottom-bar button { flex: 1 1 0; min-width: 0; height: 52px; border: none; border-radius: 10px; font: 600 13px/15px -apple-system, system-ui, sans-serif; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 3px; cursor: pointer; }
   body { padding-bottom: calc(84px + env(safe-area-inset-bottom)); }
   body.plan-full { overflow: hidden; }
@@ -39,6 +40,6 @@
 </head>
 <body>
 <div id="root"><div id="boot">Loading Millcut…</div></div>
-<script src="app.js?v=vb68a6b9"></script>
+<script src="app.js?v=v6e839ec"></script>
 </body>
 </html>
