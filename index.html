@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Millcut</title>
-<meta name="app-version" content="v7a05804">
+<meta name="app-version" content="vb20005a">
 <meta name="description" content="Measure up kitchens on site by voice: floor plan, wall drawings, 3D and a list for Mozaik.">
 <meta name="theme-color" content="#2563eb">
 <meta name="apple-mobile-web-app-capable" content="yes">
@@ -24,10 +24,12 @@
   @keyframes kmuPulse { 0%,100% { opacity: 1; transform: scale(1); } 50% { opacity: .35; transform: scale(.8); } }
   .kmu-pulse { animation: kmuPulse 1s ease-in-out infinite; }
   #boot { font: 16px -apple-system, system-ui, sans-serif; padding: 24px; opacity: .6; }
+  /* On a phone the plan sits above the wall cards; pinning it would cover the unit editor. */
+  @media (max-width: 879px) { #sticky-area { position: static !important; } }
 </style>
 </head>
 <body>
 <div id="root"><div id="boot">Loading Millcut…</div></div>
-<script src="app.js?v=v7a05804"></script>
+<script src="app.js?v=vb20005a"></script>
 </body>
 </html>
