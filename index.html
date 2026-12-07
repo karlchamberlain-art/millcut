@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Millcut</title>
-<meta name="app-version" content="veabc40d">
+<meta name="app-version" content="vd28e7c4">
 <meta name="description" content="Measure up kitchens on site by voice: floor plan, wall drawings, 3D and a shareable job code.">
 <meta name="theme-color" content="#A35D30">
 <meta name="apple-mobile-web-app-capable" content="yes">
@@ -35,6 +35,8 @@
   #sticky-area svg.plan-view { max-height: min(58vh, 520px) !important; }
   body[data-tab=walls] #sticky-area svg.plan-view { max-height: min(24vh, 300px) !important; }
   [hidden] { display: none !important; }
+  @media (max-width: 430px) { #top-bar:has(#trade-badge) .hdr-title { display: none; } }
+  @media (max-width: 350px) { #top-bar .hdr-title { display: none; } }
   #helper-btn { width: 44px; height: 44px; border: none; border-radius: 22px; padding: 0; display: inline-flex; align-items: center; justify-content: center; cursor: pointer; flex: 0 0 auto; }
   #helper-btn span { display: none; }
   body { padding-bottom: calc(var(--tabs-h) + 24px + env(safe-area-inset-bottom)); }
@@ -47,6 +49,6 @@
 </head>
 <body>
 <div id="root"><div id="boot">Loading Millcut…</div></div>
-<script src="app.js?v=veabc40d"></script>
+<script src="app.js?v=vd28e7c4"></script>
 </body>
 </html>
